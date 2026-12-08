@@ -17,6 +17,14 @@
 .st h3{margin:2px 0 0;font-size:20px;font-weight:900;color:#14213d}
 .st ul{margin:0;padding-left:18px;font-size:14px;color:#374151;display:flex;flex-direction:column;gap:3px;flex-grow:1}
 .st-o{margin:4px 0 0;font-size:13px;background:#e8f6ed;color:#14532d;border-radius:6px;padding:8px 10px}
+.mw{display:flex;flex-direction:column;background:#fff;border:1px solid #c8e8d3;border-radius:12px;overflow:hidden;text-decoration:none;color:#14213d;transition:transform .18s,box-shadow .18s}
+.mw:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(20,83,45,.16);color:#14213d}
+.mw-s{position:relative;aspect-ratio:16/11;background:#f3f6fb;overflow:hidden;border-bottom:1px solid #e5e7eb}
+.mw-s .d{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.mw-s .m{position:absolute;right:10px;bottom:10px;width:23%;aspect-ratio:9/17;object-fit:cover;object-position:top;border-radius:10px;border:3px solid #1b232a;box-shadow:0 8px 20px rgba(0,0,0,.3);background:#fff}
+.mw-t{display:flex;align-items:center;gap:8px;padding:12px 14px;font-weight:700;font-size:15.5px}
+.mw-t span{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+@media(prefers-reduced-motion:reduce){.mw{transition:none}.mw:hover{transform:none}}
 @media(max-width:1000px){.flow{flex-direction:column}.flow .arr{flex-basis:30px}.flow .arr svg{transform:rotate(90deg)}}
 @media(max-width:640px){h1{font-size:34px!important}h2{font-size:26px!important}}</style>
 </head>
@@ -288,6 +296,20 @@
           <div style="font-size:13px;font-weight:700;color:#14532d;text-transform:uppercase;letter-spacing:.5px">Tên miền của phòng khám</div>
           <div style="margin-top:6px;font-size:24px;font-weight:900;color:#14213d;word-break:break-word">&lt;tên phòng khám&gt;<span style="color:#1dab4b">.henkham.net</span></div>
           <div style="margin-top:6px;font-size:14px;color:#4b5563">Ví dụ: <b>anbinh.henkham.net</b>. TLGO dựng sẵn, phòng khám không phải mua tên miền hay thuê thiết kế.</div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between">
+          <h3 style="margin:0;font-size:22px;font-weight:900;color:#14213d">Một số mẫu website</h3>
+          <a href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener" style="font-weight:700;font-size:15px">Xem đủ 55 mẫu →</a>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px">
+          <a class="mw" href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener"><div class="mw-s"><img class="d" loading="lazy" src="https://henkham.net/mauwebhenkham/img/rang-ham-mat-d.jpg" alt="Mẫu website Răng Hàm Mặt, bản máy tính"><img class="m" loading="lazy" src="https://henkham.net/mauwebhenkham/img/rang-ham-mat-m.jpg" alt="Mẫu website Răng Hàm Mặt, bản điện thoại"></div><div class="mw-t"><span style="background:#08776d"></span>Răng Hàm Mặt</div></a>
+          <a class="mw" href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener"><div class="mw-s"><img class="d" loading="lazy" src="https://henkham.net/mauwebhenkham/img/nhi-d.jpg" alt="Mẫu website Nhi khoa, bản máy tính"><img class="m" loading="lazy" src="https://henkham.net/mauwebhenkham/img/nhi-m.jpg" alt="Mẫu website Nhi khoa, bản điện thoại"></div><div class="mw-t"><span style="background:#39732b"></span>Nhi khoa</div></a>
+          <a class="mw" href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener"><div class="mw-s"><img class="d" loading="lazy" src="https://henkham.net/mauwebhenkham/img/san-phu-d.jpg" alt="Mẫu website Sản Phụ khoa, bản máy tính"><img class="m" loading="lazy" src="https://henkham.net/mauwebhenkham/img/san-phu-m.jpg" alt="Mẫu website Sản Phụ khoa, bản điện thoại"></div><div class="mw-t"><span style="background:#a03c64"></span>Sản Phụ khoa</div></a>
+          <a class="mw" href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener"><div class="mw-s"><img class="d" loading="lazy" src="https://henkham.net/mauwebhenkham/img/da-lieu-d.jpg" alt="Mẫu website Da liễu, bản máy tính"><img class="m" loading="lazy" src="https://henkham.net/mauwebhenkham/img/da-lieu-m.jpg" alt="Mẫu website Da liễu, bản điện thoại"></div><div class="mw-t"><span style="background:#90533f"></span>Da liễu</div></a>
+          <a class="mw" href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener"><div class="mw-s"><img class="d" loading="lazy" src="https://henkham.net/mauwebhenkham/img/mat-d.jpg" alt="Mẫu website Mắt, bản máy tính"><img class="m" loading="lazy" src="https://henkham.net/mauwebhenkham/img/mat-m.jpg" alt="Mẫu website Mắt, bản điện thoại"></div><div class="mw-t"><span style="background:#244db5"></span>Mắt</div></a>
+          <a class="mw" href="https://henkham.net/mauwebhenkham" target="_blank" rel="noopener"><div class="mw-s"><img class="d" loading="lazy" src="https://henkham.net/mauwebhenkham/img/nhieu-co-so-d.jpg" alt="Mẫu website Đa khoa nhiều cơ sở, bản máy tính"><img class="m" loading="lazy" src="https://henkham.net/mauwebhenkham/img/nhieu-co-so-m.jpg" alt="Mẫu website Đa khoa nhiều cơ sở, bản điện thoại"></div><div class="mw-t"><span style="background:#164e40"></span>Đa khoa nhiều cơ sở</div></a>
         </div>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px">
